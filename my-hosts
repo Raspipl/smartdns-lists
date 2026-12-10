@@ -1,6 +1,6 @@
 # /etc/hosts
 # Generated from policy.dns
-#
+
 
 # ── Static hosts (hosts_a_* rules) ──
 217.60.179.6 tracker.openbittorrent.com
