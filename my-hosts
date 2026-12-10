@@ -1,61 +1,11 @@
-127.0.0.1 bs.yandex.ru
-127.0.0.1 yabs.yandex.ru
-127.0.0.1 an.yandex.ru
-127.0.0.1 ads.yandex.ru
-127.0.0.1 yandexadexchange.net
-127.0.0.1 adfox.ru
-127.0.0.1 ads.adfox.ru
-127.0.0.1 mobile.yandexadexchange.net
-127.0.0.1 log.lgtvsdp.com
-127.0.0.1 rdx2.lgtvsdp.com
-127.0.0.1 smartshare.lgtvsdp.com
-127.0.0.1 lgtviot.com
-127.0.0.1 a3phael99lf879.iot.eu-west-1.amazonaws.com
-127.0.0.1 doubleclick.net
-127.0.0.1 lgsmartad.com
-127.0.0.1 smartclip.com
-127.0.0.1 smartclip.net
-127.0.0.1 yumenetworks.com
-127.0.0.1 lgad.cjpowercast.com
-127.0.0.1 ad.lgappstv.com
-127.0.0.1 su.lge.com
-127.0.0.1 snu.lge.com
-127.0.0.1 su-ssl.lge.com
-127.0.0.1 content.hpgamestream.com
-127.0.0.1 geoip-integrations.us.oc.hp.com
-127.0.0.1 hpbp.io
-127.0.0.1 hpgamestream.com
-127.0.0.1 oauth-auth.oc.hp.com
-127.0.0.1 www.hpgamestream.com
-127.0.0.1 only-fans.uk
-127.0.0.1 only-fans.me
-127.0.0.1 onlyfans.wtf
-127.0.0.1 iplogger.org
-127.0.0.1 wl.gl
-127.0.0.1 ed.tc
-127.0.0.1 bc.ax
-127.0.0.1 maper.info
-127.0.0.1 2no.co
-127.0.0.1 yip.su
-127.0.0.1 iplis.ru
-127.0.0.1 ezstat.ru
-127.0.0.1 iplog.co
-127.0.0.1 grabify.org
-127.0.0.1 telemetry.api.playstation.com
-127.0.0.1 metrics.api.playstation.com
-127.0.0.1 event.api.playstation.com
-127.0.0.1 cplane.telemetry.api.playstation.com
-127.0.0.1 ad.playstation.net
-127.0.0.1 ads.playstation.net
-127.0.0.1 stats.playstation.com
-127.0.0.1 telemetry.ps4.net
-127.0.0.1 google-analytics.com
-127.0.0.1 www.google-analytics.com
-127.0.0.1 ssl.google-analytics.com
-127.0.0.1 analytics.google.com
-127.0.0.1 googletagmanager.com
-127.0.0.1 www.googletagmanager.com
-127.0.0.1 pagead2.googlesyndication.com
-127.0.0.1 adservice.google.com
-127.0.0.1 app-measurement.com
-127.0.0.1 crash
+# /etc/hosts
+# Generated from policy.dns
+
+
+
+# ── Static hosts (hosts_a_* rules) ──
+217.60.179.6 tracker.openbittorrent.com
+217.60.179.6 ntc.party
+
+217.60.179.6 plugins.jetbrains.com
+
