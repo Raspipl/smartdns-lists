@@ -1,83 +1,106 @@
-# /etc/hosts
-# Generated from policy.dns
+# ============================================================
+# RASPI HOSTS BLOCKLIST
+# SmartDNS Manager 0.10.3
+# Format: 0.0.0.0 domain
+# ============================================================
 
+# --- P2P / TRACKERS ---
+0.0.0.0 tracker.openbittorrent.com
 
-# ── Static hosts (hosts_a_* rules) ──
-217.60.179.6 tracker.openbittorrent.com
-217.60.179.6 ntc.party
-217.60.179.0 bs.yandex.ru
-217.60.179.0 yabs.yandex.ru
-217.60.179.0 an.yandex.ru
-217.60.179.0 ads.yandex.ru
-217.60.179.0 yandexadexchange.net
-217.60.179.0 adfox.ru
-217.60.179.0 ads.adfox.ru
-217.60.179.0 mobile.yandexadexchange.net
-217.60.179.0 log.lgtvsdp.com
-217.60.179.0 rdx2.lgtvsdp.com
-217.60.179.0 smartshare.lgtvsdp.com
-217.60.179.0 lgtviot.com
-217.60.179.0 a3phael99lf879.iot.eu-west-1.amazonaws.com
-217.60.179.0 doubleclick.net
-217.60.179.0 lgsmartad.com
-217.60.179.0 smartclip.com
-217.60.179.0 smartclip.net
-217.60.179.0 yumenetworks.com
-217.60.179.0 lgad.cjpowercast.com
-217.60.179.0 ad.lgappstv.com
-217.60.179.0 su.lge.com
-217.60.179.0 snu.lge.com
-217.60.179.0 su-ssl.lge.com
-217.60.179.0 content.hpgamestream.com
-217.60.179.0 geoip-integrations.us.oc.hp.com
-217.60.179.0 hpbp.io
-217.60.179.0 hpgamestream.com
-217.60.179.0 oauth-auth.oc.hp.com
-217.60.179.0 www.hpgamestream.com
-217.60.179.0 only-fans.uk
-217.60.179.0 only-fans.me
-217.60.179.0 onlyfans.wtf
-217.60.179.0 iplogger.org
-217.60.179.0 wl.gl
-217.60.179.0 ed.tc
-217.60.179.0 bc.ax
-217.60.179.0 maper.info
-217.60.179.0 2no.co
-217.60.179.0 yip.su
-217.60.179.0 iplis.ru
-217.60.179.0 ezstat.ru
-217.60.179.0 iplog.co
-217.60.179.0 grabify.org
-217.60.179.0 telemetry.api.playstation.com
-217.60.179.0 metrics.api.playstation.com
-217.60.179.0 event.api.playstation.com
-217.60.179.0 cplane.telemetry.api.playstation.com
-217.60.179.0 ad.playstation.net
-217.60.179.0 ads.playstation.net
-217.60.179.0 stats.playstation.com
-217.60.179.0 telemetry.ps4.net
-217.60.179.0 google-analytics.com
-217.60.179.0 www.google-analytics.com
-217.60.179.0 ssl.google-analytics.com
-217.60.179.0 analytics.google.com
-217.60.179.0 googletagmanager.com
-217.60.179.0 www.googletagmanager.com
-217.60.179.0 pagead2.googlesyndication.com
-217.60.179.0 adservice.google.com
-217.60.179.0 app-measurement.com
-217.60.179.0 crashlytics.com
-217.60.179.0 metrics.mzstatic.com
-217.60.179.0 telemetry.sdk.inmobi.com
-217.60.179.0 scorecardresearch.com
-217.60.179.0 sb.scorecardresearch.com
-217.60.179.0 mixpanel.com
-217.60.179.0 api.mixpanel.com
-217.60.179.0 amplitude.com
-217.60.179.0 api.amplitude.com
-217.60.179.0 sentry.io
-217.60.179.0 hotjar.com
-217.60.179.0 stats.wp.com
-217.60.179.0 pixel.facebook.com
-217.60.179.0 an.facebook.com
-217.60.179.0 metrics.icloud.com
-217.60.179.0 diagnostics.support.apple.com
+# --- YANDEX ADS ---
+0.0.0.0 bs.yandex.ru
+0.0.0.0 yabs.yandex.ru
+0.0.0.0 an.yandex.ru
+0.0.0.0 ads.yandex.ru
+0.0.0.0 yandexadexchange.net
+0.0.0.0 adfox.ru
+0.0.0.0 ads.adfox.ru
+0.0.0.0 mobile.yandexadexchange.net
+
+# --- LG SMART TV / ADS / TELEMETRY ---
+0.0.0.0 log.lgtvsdp.com
+0.0.0.0 rdx2.lgtvsdp.com
+0.0.0.0 smartshare.lgtvsdp.com
+0.0.0.0 lgtviot.com
+0.0.0.0 a3phael99lf879.iot.eu-west-1.amazonaws.com
+0.0.0.0 doubleclick.net
+0.0.0.0 lgsmartad.com
+0.0.0.0 smartclip.com
+0.0.0.0 smartclip.net
+0.0.0.0 yumenetworks.com
+0.0.0.0 lgad.cjpowercast.com
+0.0.0.0 ad.lgappstv.com
+0.0.0.0 su.lge.com
+0.0.0.0 snu.lge.com
+0.0.0.0 su-ssl.lge.com
+
+# --- HP GAMING / TELEMETRY ---
+0.0.0.0 content.hpgamestream.com
+0.0.0.0 geoip-integrations.us.oc.hp.com
+0.0.0.0 hpbp.io
+0.0.0.0 hpgamestream.com
+0.0.0.0 oauth-auth.oc.hp.com
+0.0.0.0 www.hpgamestream.com
+
+# --- WEBSITES ---
+0.0.0.0 only-fans.uk
+0.0.0.0 only-fans.me
+0.0.0.0 onlyfans.wtf
+
+# --- IP LOGGER / TRACKING LINKS ---
+0.0.0.0 iplogger.org
+0.0.0.0 wl.gl
+0.0.0.0 ed.tc
+0.0.0.0 bc.ax
+0.0.0.0 maper.info
+0.0.0.0 2no.co
+0.0.0.0 yip.su
+0.0.0.0 iplis.ru
+0.0.0.0 ezstat.ru
+0.0.0.0 iplog.co
+0.0.0.0 grabify.org
+
+# --- PLAYSTATION ADS / TELEMETRY ---
+0.0.0.0 telemetry.api.playstation.com
+0.0.0.0 metrics.api.playstation.com
+0.0.0.0 event.api.playstation.com
+0.0.0.0 cplane.telemetry.api.playstation.com
+0.0.0.0 ad.playstation.net
+0.0.0.0 ads.playstation.net
+0.0.0.0 stats.playstation.com
+0.0.0.0 telemetry.ps4.net
+
+# --- GOOGLE ADS / ANALYTICS ---
+0.0.0.0 google-analytics.com
+0.0.0.0 www.google-analytics.com
+0.0.0.0 ssl.google-analytics.com
+0.0.0.0 analytics.google.com
+0.0.0.0 googletagmanager.com
+0.0.0.0 www.googletagmanager.com
+0.0.0.0 pagead2.googlesyndication.com
+0.0.0.0 adservice.google.com
+0.0.0.0 app-measurement.com
+0.0.0.0 crashlytics.com
+
+# --- APPLE TELEMETRY ---
+0.0.0.0 metrics.mzstatic.com
+0.0.0.0 metrics.icloud.com
+0.0.0.0 diagnostics.support.apple.com
+
+# --- THIRD-PARTY ANALYTICS / TRACKERS ---
+0.0.0.0 telemetry.sdk.inmobi.com
+0.0.0.0 scorecardresearch.com
+0.0.0.0 sb.scorecardresearch.com
+0.0.0.0 mixpanel.com
+0.0.0.0 api.mixpanel.com
+0.0.0.0 amplitude.com
+0.0.0.0 api.amplitude.com
+0.0.0.0 sentry.io
+0.0.0.0 hotjar.com
+0.0.0.0 stats.wp.com
+0.0.0.0 pixel.facebook.com
+0.0.0.0 an.facebook.com
+
+# ============================================================
+# END OF RASPI HOSTS BLOCKLIST
+# ============================================================
