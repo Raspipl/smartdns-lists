@@ -4,6 +4,9 @@
 # Format: 0.0.0.0 domain
 # ========
 
+0.0.0.0 *.doubleclick.net
+0.0.0.0 doubleclick.net
+
 # --- P2P / TRACKERS ---
 0.0.0.0 tracker.openbittorrent.com
 
