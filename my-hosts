@@ -41,6 +41,10 @@
 0.0.0.0 ad.lgappstv.com
 0.0.0.0 *.ad.lgappstv.com
 0.0.0.0 lgad.cjpowercast.com
+#
+0.0.0.0 ruc.recommend.lgtvcommon.com
+0.0.0.0 ruc.nudge.lgtvcommon.com
+0.0.0.0 ruc.homeprv.lgtvcommon.com
 
 # --- HP GAMING / TELEMETRY ---
 0.0.0.0 content.hpgamestream.com
